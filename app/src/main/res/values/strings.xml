@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">OSAMA TRANSLATE</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_models">Models</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_pick_video">Pick Video</string>
+    <string name="action_open_file">Open MKV / File</string>
+    <string name="action_add_url">Video URL</string>
+    <string name="action_translate_video">Translate &amp; Dub</string>
+    <string name="action_export_srt">Export SRT</string>
+</resources>

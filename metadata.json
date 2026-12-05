@@ -1,0 +1,6 @@
+{
+  "name": "OSAMA TRANSLATE",
+  "description": "Offline real-time video speech recognition, multilingual translation, synchronized RTL subtitles, and neural dubbing for Arabic, English, and Russian.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
